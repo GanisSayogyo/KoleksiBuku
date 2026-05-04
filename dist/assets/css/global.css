@@ -1,0 +1,8 @@
+/* Global styles (overrides and site-wide utilities) */
+:root{
+  --brand-color:#6c5ce7;
+}
+body{
+  /* small override to demonstrate global CSS */
+}
+/* add global utility classes here */
